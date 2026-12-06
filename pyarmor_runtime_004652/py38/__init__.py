@@ -1,4 +1,4 @@
-# Pyarmor 8.5.10 (basic), 004652, 2025-12-04T16:07:53.847869
+# Pyarmor 9.3.1 (basic), 004652, 2026-12-05T14:04:44.369673
 def __pyarmor__():
     import platform
     import sys
@@ -6,7 +6,7 @@ def __pyarmor__():
 
     def format_system():
         plat = platform.system().lower()
-        plat = ('windows' if plat.startswith('cygwin') else
+        plat = ('cygwin' if plat.startswith('cygwin') else
                 'linux' if plat.startswith('linux') else
                 'freebsd' if plat.startswith(
                     ('freebsd', 'openbsd', 'isilon onefs')) else plat)
